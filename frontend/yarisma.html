@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilgi Yarışması</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <a class="geri" href="index.html">← Ana sayfa</a>
+    <h1>❓ Bilgi Yarışması</h1>
+
+    <!-- Oyun sırasında görünen kutu -->
+    <div id="oyun" class="kart">
+      <p class="kucuk"><span id="ilerleme"></span> · <span id="konu" class="konu"></span></p>
+      <h2 id="soru"></h2>
+      <pre id="kod" class="kod"></pre>
+      <div id="siklar" class="siklar"></div>
+      <p id="geri-bildirim" class="geri-bildirim"></p>
+      <button id="sonraki" onclick="sonrakiSoru()" hidden>Sonraki soru →</button>
+    </div>
+
+    <!-- Oyun bitince görünen kutu -->
+    <div id="sonuc" class="kart" hidden>
+      <h2>Oyun bitti!</h2>
+      <p id="sonuc-yazisi"></p>
+      <p id="puan" class="buyuk-puan"></p>
+      <p id="mesaj"></p>
+      <div id="konular-kutusu" hidden>
+        <p><strong>Tekrar etmen gereken konular:</strong></p>
+        <ul id="konular"></ul>
+      </div>
+      <button onclick="location.reload()">Tekrar oyna</button>
+    </div>
+  </main>
+
+  <script src="yarisma.js"></script>
+</body>
+</html>
