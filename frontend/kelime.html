@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelime Tahmin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <a class="geri" href="index.html">← Ana sayfa</a>
+    <h1>🔤 Kelime Tahmin</h1>
+
+    <div class="kart">
+      <p class="kucuk">İpucu: <strong id="ipucu"></strong></p>
+      <p id="gizli-kelime" class="gizli-kelime"></p>
+      <p id="haklar" class="haklar"></p>
+      <p id="mesaj" class="geri-bildirim"></p>
+
+      <div id="harfler" class="harfler"></div>
+
+      <button onclick="yeniOyun()">Yeni kelime</button>
+    </div>
+  </main>
+
+  <script src="kelime.js"></script>
+</body>
+</html>
